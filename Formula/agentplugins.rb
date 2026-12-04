@@ -1,32 +1,32 @@
 class Agentplugins < Formula
   desc "Universal installer and lifecycle manager for Agent Plugins 1.0"
   homepage "https://github.com/777genius/universal-agent-plugins"
-  version "0.1.117"
+  version "0.1.118"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/777genius/universal-agent-plugins/releases/download/agentplugins-v0.1.117/agentplugins_0.1.117_darwin_arm64", using: :nounzip
-      sha256 "358206177e38a7e5a18bed1ed685bc618ae0b1c7c016f41befb5174189a6c369"
+      url "https://github.com/777genius/universal-agent-plugins/releases/download/agentplugins-v0.1.118/agentplugins_0.1.118_darwin_arm64", using: :nounzip
+      sha256 "ceb903b6d0bbb9785a55e6db83d6612b8d0d1d9798c733b62274afffa699f382"
     else
-      url "https://github.com/777genius/universal-agent-plugins/releases/download/agentplugins-v0.1.117/agentplugins_0.1.117_darwin_amd64", using: :nounzip
-      sha256 "62d7178677fdd8b52449c8fa6e616ed0ffba2e31a350e41cdab9db290e911414"
+      url "https://github.com/777genius/universal-agent-plugins/releases/download/agentplugins-v0.1.118/agentplugins_0.1.118_darwin_amd64", using: :nounzip
+      sha256 "1589422044ca9779cac9b18fbde14616ab6865d5974e5525bc8ad9392ed77484"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/777genius/universal-agent-plugins/releases/download/agentplugins-v0.1.117/agentplugins_0.1.117_linux_arm64", using: :nounzip
-      sha256 "7442c482a54dabdf8fe70228d6011099cc252f685eeba62455c9df030a2bc66c"
+      url "https://github.com/777genius/universal-agent-plugins/releases/download/agentplugins-v0.1.118/agentplugins_0.1.118_linux_arm64", using: :nounzip
+      sha256 "0d451fb975820a10331f5784f29be2035a0c1ca928b191cc1a2e18be746c0a44"
     else
-      url "https://github.com/777genius/universal-agent-plugins/releases/download/agentplugins-v0.1.117/agentplugins_0.1.117_linux_amd64", using: :nounzip
-      sha256 "a240cc2c5044d2a51ab0adb1b9b6966f89a35143a25b6261c4e96e0e7844e17b"
+      url "https://github.com/777genius/universal-agent-plugins/releases/download/agentplugins-v0.1.118/agentplugins_0.1.118_linux_amd64", using: :nounzip
+      sha256 "24f95d20d88f8b6bff29ef51e02549b4e2cbba9162fd491c5ffe5c98259bfb6f"
     end
   end
 
 
   resource "third-party-notices" do
-    url "https://github.com/777genius/universal-agent-plugins/releases/download/agentplugins-v0.1.117/THIRD_PARTY_NOTICES.txt", using: :nounzip
+    url "https://github.com/777genius/universal-agent-plugins/releases/download/agentplugins-v0.1.118/THIRD_PARTY_NOTICES.txt", using: :nounzip
     sha256 "f19bbcef2085b8ec5c11e242130d9218260ad70552a077af0fe2093184c75bfb"
   end
 
